@@ -50,24 +50,37 @@ A brief explanation follows, but for full details the ["Configuration and config
 The following assumes you have cloned the **kisscpp** repository in your home directory.
 
 Create a root directory for **kisscpp** as well as directories for configuration, logging, lock files and caches.
-
 ```
 mkdir kisscpp
 cd kisscpp
 mkdir cache
+mkdir conf
+mkdir lock
+mkdir log
 mkdir cache
-mkdir cache
-
-KCPP_CACHE_ROOT=/home/bothadj/kisscpp/cache/
-KCPP_CFG_ROOT=/home/bothadj/kisscpp/conf/
-KCPP_LOCK_DIR=/home/bothadj/kisscpp/lock/
-KCPP_LOG_ROOT=/home/bothadj/kisscpp/log/
-KCPP_QUE_ROOT=/home/bothadj/kisscpp/cache/
-
-
-
+```
+Set up the environment variables to point to those directories:
+```
+export KCPP_CACHE_ROOT=~/kisscpp/cache/
+export KCPP_CFG_ROOT=~/kisscpp/conf/
+export KCPP_LOCK_DIR=~/kisscpp/lock/
+export KCPP_LOG_ROOT=~/kisscpp/log/
+export KCPP_QUE_ROOT=~/kisscpp/cache/
 ```
 
+Each of the examples has a directory named **kcppcfg**, this is where the configuration files for that example is kept.
 
+Create the configuration directory with the exact name of the binary executable for the example, in the directory indicated by KCPP_CFG_ROOT.
+e.g. For the kc_echo example
+```
+cd $KCPP_CFG_ROOT
+mkdir kc_echo
+cd -
+```
 
-- A simple echo example
+Now copy all the files in the **kcppcfg** directory of the **kc_echo** example, to the directory specified by **$KCPP_CFG_ROOT/kc_echo**.
+
+You should now be able to compile and run the **[kc_echo](https://github.com/TheLastCylon/kisscpp/wiki/Simple-echo-example)** example.
+
+A full list of examples follow:
+- [A simple echo example](https://github.com/TheLastCylon/kisscpp/wiki/Simple-echo-example)

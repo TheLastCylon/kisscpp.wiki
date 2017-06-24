@@ -146,7 +146,7 @@ For files named:
 There are some things that will be common for all instances of **ninjarules**,
 so you'll want to keep them in the common configuration. Here's an example of
 that:
-~~~~(ninjarules.common.json)
+```json
 {
   "kcc-stats"     : {
     "gather-period"  : "300",
@@ -158,30 +158,30 @@ that:
     "severity"       : "normal"
   }
 }
-~~~~
+```
 
 And then of course, there will be the instance level configuration files: 
-~~~~(ninjarules.1.kcppcfg)
+```json
 {
   "kcc-server"    : {
     "address"        : "locahost",
     "port"           : "9001"
   }
 }
-~~~~
-~~~~(ninjarules.2.kcppcfg)
+```
+```json
 {
   "kcc-server"    : {
     "address"        : "locahost",
     "port"           : "9002"
   }
 }
-~~~~
-~~~~(ninjarules.3.kcppcfg)
+```
+```json
 {
   "kcc-server"    : {
     "address"        : "locahost",
     "port"           : "9003"
   }
 }
-~~~~
+```

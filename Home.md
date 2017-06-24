@@ -9,7 +9,7 @@ As such, it provides functionality for the following:
 - [Standardised, human readable, Inter Process Communication](https://github.com/TheLastCylon/kisscpp/wiki/Inter-process-communication.).
 - [White listed Inter Process Communication.](https://github.com/TheLastCylon/kisscpp/wiki/White-listed-communications)
 - Thread Safe, Persisted, Queues.
-- Logging
+- [Logging.](https://github.com/TheLastCylon/kisscpp/wiki/Logging)
 - Application configuration.
 - Support for statistical reporting, for use by tools like [Cacti](http://www.cacti.net/).
 - Support for Error states, for use with tools like [Nagios](http://www.cacti.net/).

@@ -6,7 +6,8 @@ As the name indicates, the primary philosophy employed during design and develop
 
 As such, it provides functionality for the following:
 
-- Standardised, human readable, Inter Process Communication.
+- [Standardised, human readable, Inter Process Communication](https://github.com/TheLastCylon/kisscpp/wiki/Inter-process-communication.).
+- White listed Inter Process Communication.
 - Thread Safe, Persisted, Queues.
 - Logging
 - Application configuration.

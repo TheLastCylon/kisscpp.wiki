@@ -10,7 +10,7 @@ As such, it provides functionality for the following:
 - [White listed Inter Process Communication.](https://github.com/TheLastCylon/kisscpp/wiki/White-listed-communications)
 - Thread Safe, Persisted, Queues.
 - [Logging.](https://github.com/TheLastCylon/kisscpp/wiki/Logging)
-- Application configuration.
+- [Application configuration.](https://github.com/TheLastCylon/kisscpp/wiki/Configuration-and-configuration-files.)
 - Support for statistical reporting, for use by tools like [Cacti](http://www.cacti.net/).
 - Support for Error states, for use with tools like [Nagios](http://www.cacti.net/).
 

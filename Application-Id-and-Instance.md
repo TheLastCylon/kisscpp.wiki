@@ -2,6 +2,6 @@ In large corporate environments, one often has to have multiple instances of the
 
 KISSCPP solves this through mechanisms that allow you to uniquely identifying not only the application, but also each running instance of the application.
 
-Each kisscpp application has the ability to load a configuration common to all its instances, as well as a configuration specific to any one particular instance of that application.
+Each kisscpp application has the ability to load a configuration common to all its instances, as well as a configuration specific to any one particular running instance of that application.
 
-asdfasdfasdf
+It's best to keep the application id the same as that of the name of the binary executable, I don't know of any situation where I'd want the application id to differ from the name of the binary executable, but its quite possible to do so anyway.

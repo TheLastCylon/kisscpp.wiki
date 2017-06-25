@@ -1,11 +1,6 @@
 ## Format
 
-After much investigation and debate, JSON was yet again selected as the
-preferred format. In the case of configuration files, we found that INI format
-lacks the ability for nested records and XML quickly becomes an unreadable mess.
-The only down side we have identified with the use of JSON as a configuration
-file format, was it's lack of native support for comments. This is a shortcoming
-we are more than willing to live with.
+After much investigation and debate, I settled on JSON as the preferred format for configuration files. I find that the INI format lacks the ability for nested records and XML quickly becomes an unreadable mess. The only down side I have identified with the use of JSON as a configuration file format, was it's lack of native support for comments. This is a shortcoming all I've spoken to, are more than willing to live with.
 
 ## Reserved identifiers
 

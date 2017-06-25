@@ -1,4 +1,5 @@
 - [Home](https://github.com/TheLastCylon/kisscpp/wiki)
+- [Getting Started](https://github.com/TheLastCylon/kisscpp/wiki/Getting-Started)
 - [Examples](https://github.com/TheLastCylon/kisscpp/wiki/Examples)
     - [Simple echo example](https://github.com/TheLastCylon/kisscpp/wiki/Simple-echo-example)
 - [Configuration](https://github.com/TheLastCylon/kisscpp/wiki/Configuration-and-configuration-files.)

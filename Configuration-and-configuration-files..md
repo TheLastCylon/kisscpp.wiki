@@ -63,13 +63,14 @@ a sane standard to work with.
 
 As such, the following decision were made:
 
--# Only the root path for configuration files, will be under user control.
+- Only the root path for configuration files, will be under user control.
 i.e. You can specify nothing more than the path under which KISSCPP will search
 for the following:
    + A sub-directory with a name matching the application-id.
    + Files contained in that sub-directory, that match the file naming standard
    discussed above.
--# A mechanism for environment separation will be available.
+
+- A mechanism for environment separation will be available.
 i.e. You have the ability to keep environment specific files separated from
 each other. This mechanism is provided through the **KCPP\_EXEC\_ENV**
 environment variable

@@ -38,7 +38,7 @@ Your applications will also need to link to the C++ boost libraries, so keep tha
 # Configuration
 A detailed description of KISSCPP configuration files can be found [here](https://github.com/TheLastCylon/kisscpp/wiki/Configuration-and-configuration-files.)
 
-The short version of that though, is:
+The short version of that is:
 
 You need to define a place for your KISSCPP applications to:
 1. find configuration files.
@@ -50,7 +50,22 @@ To facilitate this, KISSCPP makes use of environment variables, they are:
 1. KCPP_CFG_ROOT to specify the root directory for configuration files.
 1. KCPP_LOG_ROOT to specify the root directory for log files.
 1. KCPP_QUE_ROOT to specify the root directory for queue files.
-1. KCPP_CACHE_ROOT to specify the root directory for cache files. I usually set this to the same location for KCPP_QUE_ROOT
 1. KCPP_LOCK_DIR to specify the location for keeping application lock files.
 
+For development use I edit **.bashrc** to export values for these environment variables.
+```
+export KCPP_LOCK_DIR=$HOME/lock
+export KCPP_LOG_ROOT=$HOME/logs
+export KCPP_CFG_ROOT=$HOME/conf
+export KCPP_QUE_ROOT=$HOME/cache
+---
+In a live environment, I try to get the Sys. Admin to allow me to have a root to work from. Your environment and Sys. Admin will have to be involved in decisions regarding where these directories will be.
+
+# Your applications
+With all the above done, you now need to create a director, matching your application's id, within the directory indicated by **KCPP_CFG_ROOT**, and the place your application's configuration file in that directory.
+
+For example:
+Assume the application id is **foo**
+
+Create a file in **$KCPP_CFG_ROOT/foo** named **foo.common.kcppcfg** and edit it to reflect your application's configuration.
 

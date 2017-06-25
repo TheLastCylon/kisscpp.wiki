@@ -58,7 +58,7 @@ export KCPP_LOCK_DIR=$HOME/lock
 export KCPP_LOG_ROOT=$HOME/logs
 export KCPP_CFG_ROOT=$HOME/conf
 export KCPP_QUE_ROOT=$HOME/cache
----
+```
 In a live environment, I try to get the Sys. Admin to allow me to have a root to work from. Your environment and Sys. Admin will have to be involved in decisions regarding where these directories will be.
 
 # Your applications

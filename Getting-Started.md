@@ -65,7 +65,20 @@ In a live environment, I try to get the Sys. Admin to allow me to have a root to
 With all the above done, you now need to create a director, matching your application's id, within the directory indicated by **KCPP_CFG_ROOT**, and the place your application's configuration file in that directory.
 
 For example:
+
 Assume the application id is **foo**
 
 Create a file in **$KCPP_CFG_ROOT/foo** named **foo.common.kcppcfg** and edit it to reflect your application's configuration.
 
+Here's an example of the bare minimum configuration file:
+```
+{
+  "kcc-server" : {
+    "address"        : "0.0.0.0",
+    "port"           : "9000"
+  }
+}
+```
+With that done, you should have the basics needed for running your **foo** application.
+
+Again, for more detail on configuring your application, look at the wiki page "[Configuration and configuration.](https://github.com/TheLastCylon/kisscpp/wiki/Configuration-and-configuration-files.)"

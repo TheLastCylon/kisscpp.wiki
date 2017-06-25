@@ -14,7 +14,7 @@ not prefix any of your custom configuration variables with **kcc**._
 
 | **Identifier**          | **Description**                                                                    |
 |-------------------------|------------------------------------------------------------------------------------|
-|kcc-server.address       | the hostname or ip address of the server. Set this to "0.0.0.0" if you want your application to listen on all interfaces. |
+|kcc-server.address       | the hostname or ip address of the server. Set this to "0.0.0.0" if you want your application to listen on all interfaces of the machine your application is running. |
 |kcc-server.port          | the port of the server.                                                            |
 |kcc-stats.gather-period  | Seconds between gathering statistics for historic purposes.                        |
 |kcc-stats.history-length | Number of historic stats gatherings to keep.                                       |

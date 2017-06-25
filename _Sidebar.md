@@ -1,6 +1,7 @@
 - [Home](https://github.com/TheLastCylon/kisscpp/wiki)
 - [Getting Started](https://github.com/TheLastCylon/kisscpp/wiki/Getting-Started)
 - [Configuration](https://github.com/TheLastCylon/kisscpp/wiki/Configuration-and-configuration-files.)
+- [Application Id and instance](https://github.com/TheLastCylon/kisscpp/wiki/Application-Id-and-Instance)
 - [Inter Process Communication](https://github.com/TheLastCylon/kisscpp/wiki/Inter-process-communication.)
     - [White listed communications](https://github.com/TheLastCylon/kisscpp/wiki/White-listed-communications)
 - [Logging](https://github.com/TheLastCylon/kisscpp/wiki/Logging)

@@ -1,3 +1,5 @@
+Be sure to read [this](https://github.com/TheLastCylon/kisscpp/wiki/Examples) before attempting to run the examples.
+
 This is a simple echo example to demonstrate the use of handlers.
 
 ## What are handlers?

@@ -29,7 +29,7 @@ With the dependencies in place all you'll have to do from the directory in which
 On my system, the library is installed into the **/usr/local/lib** directory. I like to create a symbolic link here, to the installed library, that will allow me to ignore the version specifics in the make files of my various applications.
 ```
 cd /usr/local/lib
-ln -s libkisscpp-0.5.so.1.0.0 libkisscpp.so
+sudo ln -s libkisscpp-0.5.so.1.0.0 libkisscpp.so
 ```
 i.e. That means my g++ commands only need **-lkisscpp** as apposed to **-lkisscpp-0.5** in order to facilitate linking to the library.
 

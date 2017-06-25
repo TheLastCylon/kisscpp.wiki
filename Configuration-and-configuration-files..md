@@ -12,16 +12,16 @@ conflict between KISSCPP specific configuration and your own application data, d
 not prefix any of your custom configuration variables with **kcc**._
 
 
-| **Identifier**          | **Description**                                                                                                                     |
-|-------------------------|-------------------------------------------------------------------------------------------------------------------------------------|
-|kcc-server.address       | the hostname or ip address of the server.                                                                                           |
-|kcc-server.port          | the port of the server.                                                                                                             |
-|kcc-stats.gather-period  | Seconds between gathering statistics for historic purposes.                                                                         |
-|kcc-stats.history-length | Number of historic stats gatherings to keep.                                                                                        |
-|kcc-log-level.type       | The default type limitation on logs.                                                                                                |
-|kcc-log-level.severity   | The default severity limitation on logs.                                                                                            |
-|kcc-log-level.buff-size  | The number of log lines to buffer, before writing to disk.                                                                          |
-|kcc-white-list           | A root node containing data regarding white list communications. More detail available [here](md_white_listed_communications.html). |
+| **Identifier**          | **Description**                                                                    |
+|-------------------------|------------------------------------------------------------------------------------|
+|kcc-server.address       | the hostname or ip address of the server. Set this to "0.0.0.0" if you want your application to listen on all interfaces. |
+|kcc-server.port          | the port of the server.                                                            |
+|kcc-stats.gather-period  | Seconds between gathering statistics for historic purposes.                        |
+|kcc-stats.history-length | Number of historic stats gatherings to keep.                                       |
+|kcc-log-level.type       | The default type limitation on logs.                                               |
+|kcc-log-level.severity   | The default severity limitation on logs.                                           |
+|kcc-log-level.buff-size  | The number of log lines to buffer, before writing to disk.                         |
+|kcc-white-list           | A root node containing data regarding white list communications. More detail available [here](https://github.com/TheLastCylon/kisscpp/wiki/White-listed-communications). |
 
 ## Configuration file naming standard
 KISSCPP applications will have configuration files named as follows:

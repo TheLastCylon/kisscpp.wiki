@@ -81,4 +81,4 @@ Here's an example of the bare minimum configuration file:
 ```
 With that done, you should have the basics needed for running your **foo** application.
 
-Again, for more detail on configuring your application, look at the wiki page "[Configuration and configuration.](https://github.com/TheLastCylon/kisscpp/wiki/Configuration-and-configuration-files.)"
+Again, for more detail on configuring your application, look at the wiki page "[Configuration and configuration files.](https://github.com/TheLastCylon/kisscpp/wiki/Configuration-and-configuration-files.)"

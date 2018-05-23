@@ -2,7 +2,7 @@
 In any message based system you have shared functionality across applications.
 
 The ability to send, receive, parse and process messages, is a technical
-problem that should be centralised in a simple library.
+problem that should be centralized in a simple library.
 
 KISSCPP provides a framework and an application level communications standard,
 allowing developers to create message based systems quickly and easily.
@@ -70,7 +70,7 @@ components.
 
 # KISSCPP Standard Inter Process Communication.
 
-As part of the standardisation attempts in KISSCPP a decision was made to use JSON as a communications protocol.
+As part of the standardization attempts in KISSCPP a decision was made to use JSON as a communications protocol.
 Yes, there are more optimal protocols to use in terms of speed, and yes, there are better protocols in terms of human readability.
 
 JSON however, is the best match for both speed and human readability.
@@ -97,7 +97,7 @@ tools.
 
 ## Reserved identifiers.
 
-Within the context of JSON as a protocol, we need to standardise on a few
+Within the context of JSON as a protocol, we need to standardize on a few
 identifiers, in order to make sure we can handle communication basics.
 Note:
 
@@ -116,7 +116,7 @@ _The **kcm** prefix, is shorthand for (K)iss(C)pp (M)essage. To prevent conflict
 
 ## Basic terminology
 
-The digram below provides a view on terminology problems I need to get out of the
+The diagram below provides a view on terminology problems I need to get out of the
 way here. The phrase "Making a request." with respect to inter process
 communication, could mean steps 1 through 6, or simply step 1 or even steps 1
 through 3.
@@ -131,7 +131,7 @@ referring to, contained within the parenthesis.
 
 i.e.
 
-* IPCOM(1-2) would be referring to steps 1 and 2 on the digram.
+* IPCOM(1-2) would be referring to steps 1 and 2 on the diagram.
 * IPCOM(1-5) would refer to steps 1 through 5, while 
 * IPCOM(4) would refer to only step 4.
 
